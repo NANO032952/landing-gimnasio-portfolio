@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sky Gym (Av. Principal 1234, CABA). Musculación, peso libre, racks, cardio y rutinas personalizadas. Conocé nuestros horarios y pases presenciales.">
+  <title>Sky Gym | Gimnasio presencial — Musculación, peso libre, cardio y funcional</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="#">
+  <meta property="og:title" content="Sky Gym | Musculación, Peso Libre y Cardio">
+  <meta property="og:description" content="Entrená en Sky Gym (Av. Principal 1234, CABA). Conocé nuestras instalaciones, horarios y pases mensuales presenciales.">
+  <meta property="og:image" content="img/skygym-logo.jpg">
+  <link rel="icon" href="img/skygym-logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar fija -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__contenedor">
+      <a class="navbar__logo" href="#inicio" aria-label="Sky Gym - Inicio">
+        <img src="img/skygym-logo.jpg" alt="Sky Gym musculación" width="1024" height="998">
+      </a>
+
+      <button class="navbar__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navbar__menu" id="menu-principal" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#instalaciones">Instalaciones</a>
+        <a href="#planes">Planes</a>
+        <a href="#horarios">Horarios y ubicación</a>
+      </nav>
+
+      <a class="btn btn--principal navbar__cta" href="#horarios">Vení a entrenar</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__contenedor">
+        <div class="hero__media">
+          <img class="hero__logo" src="img/skygym-logo.jpg"
+               alt="Cartel de Sky Gym musculación con bicicletas de spinning"
+               width="1024" height="998">
+        </div>
+
+        <p class="hero__eyebrow">Gimnasio presencial</p>
+        <h1 class="hero__titulo">Entrená fuerte.<br>Viví más alto.</h1>
+        <p class="hero__texto">
+          Musculación, peso libre, cardio y funcional en un solo lugar.
+          Elegí tu pase y aboná directamente en el gimnasio. Sin pagos online.
+        </p>
+
+        <div class="hero__acciones">
+          <a class="btn btn--principal btn--grande" href="#horarios">Vení a entrenar</a>
+          <a class="btn btn--secundario" href="#instalaciones">Ver instalaciones</a>
+        </div>
+
+        <ul class="hero__beneficios">
+          <li>Clases y máquinas para todos los niveles</li>
+          <li>Planes claros, sin pagos online</li>
+          <li>Atención personalizada desde el primer día</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Instalaciones -->
+    <section class="seccion seccion--instalaciones" id="instalaciones">
+      <div class="contenedor instalaciones__grid">
+        <div class="instalaciones__texto">
+          <p class="seccion__eyebrow">Nuestro espacio</p>
+          <h2 class="seccion__titulo">Instalaciones pensadas para entrenar</h2>
+          <p class="seccion__bajada">
+            Un salón amplio, iluminado y equipado para que solo te preocupes por tu entrenamiento.
+            Zona de peso libre, máquinas de musculación, sector de cardio y espacio para trabajo funcional.
+          </p>
+          <ul class="lista-check">
+            <li>Máquinas y mancuernas en buen estado</li>
+            <li>Ambiente amplio y ventilado</li>
+            <li>Área de cardio y entrenamiento funcional</li>
+          </ul>
+          <a class="btn btn--principal" href="#horarios">Conocé el gimnasio</a>
+        </div>
+
+        <div class="instalaciones__visual" aria-label="Beneficios del salón">
+          <article class="beneficio-card">
+            <span class="beneficio-card__icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M3 9v6M6.5 7v10M17.5 7v10M21 9v6M6.5 12h11"/>
+              </svg>
+            </span>
+            <h3>Zona de Peso Libre</h3>
+            <p>Espacio amplio para entrenar con barra, discos y mancuernas sin limitaciones.</p>
+          </article>
+
+          <article class="beneficio-card">
+            <span class="beneficio-card__icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 20V5M20 20V5M4 5h16M4 11h16M7 11v4M17 11v4"/>
+              </svg>
+            </span>
+            <h3>Racks y Mancuernas</h3>
+            <p>Racks de musculación y mancuernas listas para cada serie, con buena técnica.</p>
+          </article>
+
+          <article class="beneficio-card">
+            <span class="beneficio-card__icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/>
+                <path d="M6 17l4-8h5l3 8M10 9 9 6h4M14 9l2-3M8 14h7"/>
+              </svg>
+            </span>
+            <h3>Sector Cardio / Spinning</h3>
+            <p>Bicicletas, cintas y elípticas para sumar resistencia y energía a tu rutina.</p>
+          </article>
+
+          <article class="beneficio-card">
+            <span class="beneficio-card__icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="11" cy="8" r="3.5"/>
+                <path d="M4 20c0-4 3.1-6.5 7-6.5 1.3 0 2.5.3 3.5.8"/>
+                <path d="M16 14.5l2 2 3.5-4"/>
+              </svg>
+            </span>
+            <h3>Profesores Capacitados</h3>
+            <p>Acompañamiento constante en sala, corrección de técnica y armado de rutinas personalizadas para que entrenes seguro y logres tus objetivos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes presenciales -->
+    <section class="seccion seccion--planes" id="planes">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="seccion__eyebrow">Planes presenciales</p>
+          <h2 class="seccion__titulo">EMPEZÁ HOY MISMO</h2>
+          <p class="seccion__bajada">
+            Elegí tu Pase Libre Mensual y aboná directamente en recepción.
+            <strong>Sin pagos online.</strong>
+          </p>
+        </header>
+
+        <div class="planes__unico">
+          <article class="plan-card plan-card--principal">
+            <span class="plan-card__etiqueta">ABONO PRESENCIAL EN RECEPCIÓN</span>
+            <h3>PASE LIBRE MENSUAL</h3>
+
+            <div class="plan-card__pagos">
+              <div class="pago pago--destacado">
+                <span class="pago__insignia">MEJOR PRECIO</span>
+                <p class="pago__titulo">Pago en Efectivo</p>
+                <p class="pago__precio">$45.000 <span>/ mes</span></p>
+              </div>
+
+              <div class="pago">
+                <p class="pago__titulo">Pago por Transferencia</p>
+                <p class="pago__precio">$50.000 <span>/ mes</span></p>
+              </div>
+            </div>
+
+            <ul class="plan-card__beneficios">
+              <li>Acceso libre todo el mes</li>
+              <li>Musculación + Peso Libre + Cardio</li>
+              <li>Rutina personalizada incluida</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="planes__nota">
+          Aboná tus planes directamente en recepción del gimnasio.
+          <strong>Sky Gym no cobra ni recibe pagos online.</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- Horarios y ubicación -->
+    <section class="seccion seccion--horarios" id="horarios">
+      <div class="contenedor horarios__grid">
+        <div class="horarios__bloque">
+          <p class="seccion__eyebrow">Horarios de atención</p>
+          <h2 class="seccion__titulo">¿Cuándo entrenamos?</h2>
+
+          <table class="horarios__tabla">
+            <caption class="visually-hidden">Horarios de apertura de Sky Gym</caption>
+            <tbody>
+              <tr><th scope="row">Lunes</th><td>06:30 – 22:00</td></tr>
+              <tr><th scope="row">Martes</th><td>06:30 – 22:00</td></tr>
+              <tr><th scope="row">Miércoles</th><td>06:30 – 22:00</td></tr>
+              <tr><th scope="row">Jueves</th><td>06:30 – 22:00</td></tr>
+              <tr><th scope="row">Viernes</th><td>06:30 – 22:00</td></tr>
+              <tr><th scope="row">Sábado</th><td>09:00 – 17:00</td></tr>
+              <tr><th scope="row">Domingo</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+          <p class="horarios__aclaracion">Horarios sujetos a cambios. Confirmalos en recepción antes de venir.</p>
+        </div>
+
+        <div class="horarios__bloque">
+          <p class="seccion__eyebrow">Dónde estamos</p>
+          <h2 class="seccion__titulo">Ubicación</h2>
+          <address class="horarios__direccion">
+            Dirección: Av. Principal 1234, CABA.
+          </address>
+          <p class="horarios__aclaracion">
+            Pasá a conocernos: te mostramos las instalaciones y te ayudamos a elegir tu pase en recepción.
+          </p>
+          <a class="btn btn--principal"
+             href="#"
+             target="_blank" rel="noopener">Ver ubicación en Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer__contenedor">
+      <img src="img/skygym-logo.jpg" alt="Sky Gym musculación" width="1024" height="998">
+      <p>Gimnasio presencial · Musculación, peso libre, cardio y funcional.</p>
+      <p>Sin pagos online. Aboná tus planes directamente en recepción.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
